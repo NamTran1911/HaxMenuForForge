@@ -1,0 +1,26 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.nosaki.apochacks.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "com.nosaki.apochacks.mixin.ApocMixinPlugin",
+  "refmap": "apochacks.refmap.json",
+  "mixins": [],
+  "client": [
+    "FogRendererMixin",
+    "LightTextureMixin",
+    "GameRendererMixin",
+    "ClientPacketListenerMixin",
+    "LocalPlayerMixin",
+    "OculusLegacyUniformsMixin",
+    "OculusModernUniformsMixin",
+    "MinecraftMixin",
+    "TimerMixin",
+    "EntityMixin",
+    "CameraMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
