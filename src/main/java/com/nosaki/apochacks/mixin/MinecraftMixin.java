@@ -1,5 +1,6 @@
 package com.nosaki.apochacks.mixin;
 
+import com.nosaki.apochacks.access.MixinAccessors;
 import com.nosaki.apochacks.core.ModuleManager;
 import com.nosaki.apochacks.modules.misc.FastPlace;
 import net.minecraft.client.Minecraft;

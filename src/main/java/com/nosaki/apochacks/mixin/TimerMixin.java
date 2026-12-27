@@ -1,5 +1,6 @@
 package com.nosaki.apochacks.mixin;
 
+import com.nosaki.apochacks.access.MixinAccessors;
 import com.nosaki.apochacks.modules.misc.Timer;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;

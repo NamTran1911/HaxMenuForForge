@@ -4,7 +4,7 @@ import com.nosaki.apochacks.core.Category;
 import com.nosaki.apochacks.core.Module;
 import com.nosaki.apochacks.core.ModuleManager;
 import com.nosaki.apochacks.core.settings.NumberSetting;
-import com.nosaki.apochacks.mixin.MixinAccessors;
+import com.nosaki.apochacks.access.MixinAccessors;
 import net.minecraft.client.Minecraft;
 
 public class Timer extends Module {

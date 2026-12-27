@@ -1,4 +1,4 @@
-package com.nosaki.apochacks.mixin;
+package com.nosaki.apochacks.access;
 
 import net.minecraft.client.Timer;
 
