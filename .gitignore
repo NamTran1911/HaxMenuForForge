@@ -1,5 +1,5 @@
 # eclipse
-bin
+bin/
 *.launch
 .settings
 .metadata
@@ -14,12 +14,13 @@ out
 .idea
 
 # gradle
-build
-.gradle
+build/
+.gradle/
 
 # other
 eclipse
-run
+run/
+.vscode/
 
 # Files from Forge MDK
 forge*changelog.txt
